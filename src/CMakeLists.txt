@@ -1,0 +1,12 @@
+idf_component_register(
+    SRCS
+        "light_sensor/main.c"
+        "light_sensor/ble_mesh.c"
+    INCLUDE_DIRS
+        "."
+        "light_sensor"
+    REQUIRES
+        bt
+        ble_mesh_example_init
+        nvs_flash
+)
