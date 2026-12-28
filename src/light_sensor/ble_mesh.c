@@ -45,7 +45,7 @@ static esp_ble_mesh_comp_t composition = {
     .elements = elements,
 };
 
-static esp_ble_mesh_prov_t provision = {0};
+static esp_ble_mesh_prov_t provision = { .uuid = dev_uuid };
 
 static void prov_callback(
     esp_ble_mesh_prov_cb_event_t event,

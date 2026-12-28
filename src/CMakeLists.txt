@@ -1,12 +1,13 @@
 idf_component_register(
     SRCS
-        "light_sensor/main.c"
-        "light_sensor/ble_mesh.c"
+        "switch_node/main.c"
+        "switch_node/ble_mesh.c"
     INCLUDE_DIRS
         "."
-        "light_sensor"
+        "switch_node"
     REQUIRES
         bt
         ble_mesh_example_init
         nvs_flash
+        driver
 )
